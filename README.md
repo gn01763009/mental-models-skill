@@ -2,6 +2,8 @@
 
 An agent skill for testing assumptions, comparing tradeoffs and finding the next useful experiment. It draws on **70 mental models across 14 disciplines**. The skill and model prompts are written in Traditional Chinese. Ask in English for an English response.
 
+![70 mental models across 14 disciplines, each with a small sketch. Highlighted: Falsifiability, Feedback Loops and Nash Equilibrium, picked for a tower-defense balance question.](assets/catalog.png)
+
 ## Install
 
 Clone the repository into a new folder named `mental-models` in your project's skills directory. For a Codex project, run this from the project root:
